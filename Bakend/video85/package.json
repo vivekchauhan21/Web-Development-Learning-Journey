@@ -1,0 +1,19 @@
+{
+  "name": "spotify",
+  "version": "1.0.0",
+  "description": "this is a spotify clone for my app",
+  "main": "server85.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "spotify",
+    "music"
+  ],
+  "author": "vivek",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1",
+    "slugify": "^1.6.6"
+  }
+}

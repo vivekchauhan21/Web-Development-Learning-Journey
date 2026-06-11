@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS selectors</title>
+    <style>
+        /* div{
+            element selectors 
+             background-color: violet;
+
+        } */
+        /* Class selector */
+        .blue{
+            background-color: blue;
+
+        }
+        /* Id selector */
+        #green{
+            background-attachment: purple;
+        }
+        /* Child selector */
+        div > p{
+            background-color: orange;
+            color: red;
+        }
+        /* descendant selector */
+        div  p{
+            background-color: pink;
+            color: green;
+        }
+        *{
+            margin:0;
+            padding:o;
+        }
+        /* universal selector */
+        *{
+            margin:0;
+            padding:o;
+        }
+        /* pseudo selecor */
+        a:visited{
+            color: yellow;
+        }
+        /* a:link{
+            background-color: brown;
+        } */
+        a:active{
+            background-color: red;
+        }
+        a:hover{
+             background-color: black;
+        }
+        p:first-child{
+          background-color: aqua;  
+        }
+
+</style>
+</head>
+<body>
+    <div class="one">
+      <p>Hey i am one</p>
+      <p>Hey i am second</p>
+    </div>
+    <div class="blue">
+        <h1>hey this is called class selector</h1>
+            <p>Para inside div</p>
+
+    </div>
+    <div id="green">
+        <h1>hey this is called id selector</h1>
+    </div>
+    <a href="https://www.google.com">Go to google</a>
+    <a href="https://www.facebook.com">Go to facebook</a>
+    
+</body>
+</html>

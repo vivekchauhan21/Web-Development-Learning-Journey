@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css specificity</title>
+    <style>
+        /* the specificity of this selector is 1 */
+        h1{
+            color: aqua;
+        }
+                /* the specificity of this selector is 1 + 10 */
+
+        h1.yellow{
+            color: yellow;
+        }
+                /* the specificity of this selector is 10 */
+
+        .cred{
+            color: red;
+        }
+                /* the specificity of this selector is 10 */
+
+        .purple{
+            color: purple;
+        }
+        /* this is an example of attribute selecter
+        [data-x=a]{
+            background-color: red;
+        } */
+
+                        /* the specificity of this selector is 1+10+10+10=41 */
+
+         a.vivekclass.rohan-class[href]:hover{
+            color: black;
+         }
+    </style>
+</head>
+<body>
+    <div>
+        <h1 class="yellow cred purple">CSS Specifity</h1>
+    </div>
+</body>
+</html>

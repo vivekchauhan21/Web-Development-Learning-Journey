@@ -1,0 +1,16 @@
+nav, ul{
+    display: flex;
+}
+
+li{
+    list-style: none;
+    color: yellow;
+}
+
+ul{
+    gap: 34px;
+}
+
+nav{
+    background-color: rgb(0, 0, 0);
+}

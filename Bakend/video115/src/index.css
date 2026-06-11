@@ -1,0 +1,21 @@
+nav {
+  display: flex;
+  gap: 34px;
+  background-color: blue; /* 👈 Adds the blue background */
+  padding: 15px 20px;     /* 👈 Adds some spacing inside the navbar so it looks clean */
+
+  justify-content: center;
+}
+
+/* Optional: If your links become hard to read against the blue background, 
+   this turns the text white and removes the default underlines */
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+/* Optional: Makes sure your active links still stand out against the blue background */
+nav a.red {
+  color: #ff4d4d; /* A lighter red/coral that looks better on blue than pure dark red */
+  font-weight: bold;
+}

@@ -1,0 +1,6 @@
+-> npm i --global nodemon
+-> npm init -y
+-> nodemon main.js
+-> npx nodemon main.js
+-> npm i express
+-> nodemon express@4
